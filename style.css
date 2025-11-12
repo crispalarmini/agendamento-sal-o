@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&display=swap');
+:root{
+  --bg: #f6f7fb;
+  --card: #ffffff;
+  --accent: #6b4f3a;
+  --accent-2:#cfac6a;
+  --muted: #7b7b7b;
+  --text: #2b2b2b;
+  --radius:12px;
+  --shadow: 0 10px 30px rgba(45,52,66,0.08);
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,Arial;background:var(--bg);color:var(--text);-webkit-font-smoothing:antialiased}
+.topo{background:linear-gradient(90deg, rgba(207,172,106,0.08), rgba(107,79,58,0.04));padding:28px 20px;text-align:center}
+.topo h1{margin:0;font-weight:700;letter-spacing:0.6px}
+.topo .tag{margin-top:6px;color:var(--muted);font-size:0.95rem}
+
+.container{max-width:1000px;margin:28px auto;display:grid;grid-template-columns:1fr 1fr;gap:22px;padding:0 20px}
+.card{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:18px}
+.form-card h2,.list-card h2{margin:0 0 12px 0;font-size:1.1rem}
+label{display:block;margin-top:10px;font-size:0.9rem;color:var(--muted)}
+input,select{width:100%;padding:10px;margin-top:6px;border:1px solid #ececec;border-radius:10px;font-size:0.95rem}
+.row{display:flex;gap:10px;margin-top:6px}
+.col{flex:1}
+.actions{display:flex;gap:10px;margin-top:14px}
+.btn{background:var(--accent);border:none;color:white;padding:10px 14px;border-radius:10px;font-weight:600;cursor:pointer;transition:all .14s ease;box-shadow:0 6px 18px rgba(107,79,58,0.08)}
+.btn:hover{transform:translateY(-2px);background:var(--accent-2)}
+.btn.mut{background:#efefef;color:#333;border:1px solid #e2e2e2}
+.lista{max-height:520px;overflow:auto;padding-right:6px}
+.item{display:flex;justify-content:space-between;align-items:center;background:#fff;border-radius:10px;padding:12px;margin:10px 0;border-left:4px solid rgba(207,172,106,0.25)}
+.item .info{max-width:78%}
+.item .acoes{display:flex;gap:8px}
+.acao{background:transparent;border:1px solid #eee;padding:8px;border-radius:8px;cursor:pointer}
+.acao.edit{border-color:var(--accent-2);color:var(--accent)}
+.acao.del{border-color:#f3b0a0;color:#b84a2f}
+.empty{color:var(--muted);padding:8px}
+
+.rodape{text-align:center;padding:16px;color:var(--muted);font-size:0.9rem}
+
+/* responsivo */
+@media (max-width:880px){.container{grid-template-columns:1fr;padding:16px}}

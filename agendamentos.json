@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1762815423554,
+    "nome": "Cris",
+    "telefone": "1199999999",
+    "servico": "Escova",
+    "data": "2025-11-12",
+    "hora": "14:00"
+  },
+  {
+    "id": 1762816389490,
+    "nome": "Eloisa",
+    "telefone": "11 99999999",
+    "servico": "Corte de cabelo",
+    "data": "2025-11-13",
+    "hora": "13:00"
+  },
+  {
+    "id": 1762816913904,
+    "nome": "Cleonice",
+    "telefone": "11 999999999",
+    "servico": "Coloração",
+    "data": "2025-11-14",
+    "hora": "12:45"
+  }
+]
